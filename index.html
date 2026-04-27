@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForensiVault | Digital Incident Response</title>
+    <meta name="description" content="Secure cloud-based platform for incident response and digital forensic investigations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved accent-icon"></i>
+                <h2>ForensiVault</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="#" data-view="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+                    <li><a href="#" data-view="evidence"><i class="fa-solid fa-folder-closed"></i> Evidence Vault</a></li>
+                    <li><a href="#" data-view="tools"><i class="fa-solid fa-microscope"></i> Forensic Tools</a></li>
+                    <li><a href="#" data-view="alerts"><i class="fa-solid fa-bell"></i> Alerts <span class="badge">3</span></a></li>
+                    <li><a href="#" data-view="settings"><i class="fa-solid fa-gear"></i> Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="system-status">
+                    <span class="status-indicator online"></span> System Secure
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" placeholder="Search case files, hashes, or logs...">
+                </div>
+                <div class="user-profile">
+                    <div class="role-badge">Admin Investigator</div>
+                    <img src="https://ui-avatars.com/api/?name=Admin+User&background=0D8ABC&color=fff" alt="User Avatar" class="avatar">
+                </div>
+            </header>
+
+            <!-- Dashboard View -->
+            <div id="view-dashboard" class="view-section active">
+                <div class="page-header">
+                    <h1>Incident Monitoring</h1>
+                    <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> New Case</button>
+                </div>
+
+                <!-- Stats Row -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon cyber-blue"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="stat-info">
+                            <h3>Active Cases</h3>
+                            <p class="stat-number">12</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon warning-orange"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <div class="stat-info">
+                            <h3>Critical Alerts</h3>
+                            <p class="stat-number">3</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon neon-green"><i class="fa-solid fa-hard-drive"></i></div>
+                        <div class="stat-info">
+                            <h3>Evidence Stored</h3>
+                            <p class="stat-number">4.2 TB</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon cyber-purple"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="stat-info">
+                            <h3>Active Analyses</h3>
+                            <p class="stat-number">5</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Widgets Grid -->
+                <div class="widgets-grid">
+                    <!-- Automated Alerts -->
+                    <div class="widget alerts-widget">
+                        <div class="widget-header">
+                            <h2>Suspicious Activity Alerts</h2>
+                            <a href="#" class="view-all">View All</a>
+                        </div>
+                        <div class="alert-list">
+                            <div class="alert-item high-severity">
+                                <i class="fa-solid fa-skull-crossbones"></i>
+                                <div class="alert-content">
+                                    <h4>Ransomware Signature Detected</h4>
+                                    <p>Node: WIN-SERVER-04 | 10 mins ago</p>
+                                </div>
+                                <button class="btn-icon dismiss-alert" title="Dismiss"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                            <div class="alert-item medium-severity">
+                                <i class="fa-solid fa-user-ninja"></i>
+                                <div class="alert-content">
+                                    <h4>Unauthorized Access Attempt</h4>
+                                    <p>Firewall Log: 192.168.1.105 | 45 mins ago</p>
+                                </div>
+                                <button class="btn-icon dismiss-alert" title="Dismiss"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                            <div class="alert-item low-severity">
+                                <i class="fa-solid fa-file-export"></i>
+                                <div class="alert-content">
+                                    <h4>Mass File Exfiltration Anomaly</h4>
+                                    <p>User: jdoe | 2 hours ago</p>
+                                </div>
+                                <button class="btn-icon dismiss-alert" title="Dismiss"><i class="fa-solid fa-xmark"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secure Storage -->
+                    <div class="widget storage-widget">
+                        <div class="widget-header">
+                            <h2>Secure Evidence Vault</h2>
+                            <button class="btn btn-secondary btn-sm"><i class="fa-solid fa-upload"></i> Upload</button>
+                        </div>
+                        <div class="file-list">
+                            <div class="file-item">
+                                <i class="fa-solid fa-file-zipper icon-blue"></i>
+                                <div class="file-info">
+                                    <h4>memory_dump_server01.raw</h4>
+                                    <p>SHA-256: 8f4e2... | 16 GB</p>
+                                </div>
+                                <span class="file-status secure"><i class="fa-solid fa-lock"></i> Secured</span>
+                            </div>
+                            <div class="file-item">
+                                <i class="fa-solid fa-file-image icon-purple"></i>
+                                <div class="file-info">
+                                    <h4>disk_image_ceo_laptop.e01</h4>
+                                    <p>SHA-256: c3a9f... | 500 GB</p>
+                                </div>
+                                <span class="file-status secure"><i class="fa-solid fa-lock"></i> Secured</span>
+                            </div>
+                            <div class="file-item">
+                                <i class="fa-solid fa-file-lines icon-green"></i>
+                                <div class="file-info">
+                                    <h4>firewall_logs_q3.csv</h4>
+                                    <p>SHA-256: 1d8b5... | 2.4 MB</p>
+                                </div>
+                                <span class="file-status secure"><i class="fa-solid fa-lock"></i> Secured</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Forensic Tools -->
+                    <div class="widget tools-widget full-width">
+                        <div class="widget-header">
+                            <h2>Digital Forensic Tools Integration</h2>
+                        </div>
+                        <div class="tools-grid">
+                            <div class="tool-card">
+                                <div class="tool-logo">
+                                    <i class="fa-solid fa-compact-disc"></i>
+                                </div>
+                                <h3>FTK Imager</h3>
+                                <p>Create exact copies of original evidence without making changes to it.</p>
+                                <button class="btn btn-outline launch-tool">Launch Imager</button>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-logo">
+                                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                                </div>
+                                <h3>Autopsy</h3>
+                                <p>Digital forensics platform to investigate disk images and recover deleted files.</p>
+                                <button class="btn btn-outline launch-tool">Open Autopsy</button>
+                            </div>
+                            <div class="tool-card">
+                                <div class="tool-logo">
+                                    <i class="fa-solid fa-network-wired"></i>
+                                </div>
+                                <h3>Volatility</h3>
+                                <p>Advanced memory forensics framework for incident response and malware extraction.</p>
+                                <button class="btn btn-outline launch-tool">Run Volatility</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Toast Notification Container -->
+            <div id="toast-container" class="toast-container"></div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
